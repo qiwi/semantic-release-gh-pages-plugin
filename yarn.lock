@@ -2379,20 +2379,20 @@ gh-pages@^6.2.0:
     fs-extra "^11.1.1"
     globby "^11.1.0"
 
-git-up@^8.0.0:
-  version "8.0.0"
-  resolved "https://registry.yarnpkg.com/git-up/-/git-up-8.0.0.tgz#674d398f95c4f70b4193f3f3d87c73cf28c2bee1"
-  integrity sha512-uBI8Zdt1OZlrYfGcSVroLJKgyNNXlgusYFzHk614lTasz35yg2PVpL1RMy0LOO2dcvF9msYW3pRfUSmafZNrjg==
+git-up@^9.0.0:
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/git-up/-/git-up-9.0.0.tgz#fb6f0c015b79ab843949f730f8f3206e3fb23e46"
+  integrity sha512-fWZCHJLfTUT27z8R3Sz4eBiD91oIqHjUIRdH4I+Rl7SyN6Wt3r2Q2SvUQVsueLwjJFBe47J5u0ndnYqYtl/VxQ==
   dependencies:
     is-ssh "^1.4.0"
-    parse-url "^9.2.0"
+    parse-url "^11.2.0"
 
-git-url-parse@^16.0.0:
-  version "16.0.0"
-  resolved "https://registry.yarnpkg.com/git-url-parse/-/git-url-parse-16.0.0.tgz#04dcc54197ad9aa2c92795b32be541d217c11f70"
-  integrity sha512-Y8iAF0AmCaqXc6a5GYgPQW9ESbncNLOL+CeQAJRhmWUOmnPkKpBYeWYp4mFd3LA5j53CdGDdslzX12yEBVHQQg==
+git-url-parse@^17.0.0:
+  version "17.0.0"
+  resolved "https://registry.yarnpkg.com/git-url-parse/-/git-url-parse-17.0.0.tgz#1accdbcca45482e9694afe17327594f1540cd811"
+  integrity sha512-S14YxdqBBTngZy0tQUMYqncr+l+OE3Y48KTvXHaxjB4Pha2FtH4Z5Aux/QeoWTqm4zj9JX6Qn46R4eZiLB+McA==
   dependencies:
-    git-up "^8.0.0"
+    git-up "^9.0.0"
 
 glob-parent@^5.1.2:
   version "5.1.2"
@@ -4002,6 +4002,20 @@ parse-path@^7.0.0:
   integrity sha512-Euf9GG8WT9CdqwuWJGdf3RkUcTBArppHABkO7Lm8IzRQp0e2r/kkFnmhu4TSK30Wcu5rVAZLmfPKSBBi9tWFog==
   dependencies:
     protocols "^2.0.0"
+
+parse-path@^7.1.0:
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/parse-path/-/parse-path-7.1.2.tgz#c581aafec5f4ce27a673ebb4d1fba7143624329f"
+  integrity sha512-h+A18FpPFOuix3Ep9xWZc5EekoVVlXgV9jh49DsyooTw8ZXwDtbIBqQKM8CHpxnaFtwkO+HZ63J+Z2DTfCpmBg==
+  dependencies:
+    protocols "^2.0.0"
+
+parse-url@^11.2.0:
+  version "11.2.0"
+  resolved "https://registry.yarnpkg.com/parse-url/-/parse-url-11.2.0.tgz#46ba234924658776237bee8017273de81d410d6d"
+  integrity sha512-9+UMPNA22KwB0B5otgv90VzicrMakxxM0uk63sACItrF4x/CuvC6u9pNze/sUJ3v+xvUtK8tNDFdk1wWHxdhtw==
+  dependencies:
+    parse-path "^7.1.0"
 
 parse-url@^9.2.0:
   version "9.2.0"
